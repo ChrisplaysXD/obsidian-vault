@@ -594,3 +594,18 @@ since the subnet start from 0 and the size is 32 then the next subnet is 32 so b
 ### question 3
 Split the network 10.200.20.0/27 into 4 subnets and submit the network address of the 3rd subnet as the answer.
 answer=10.200.20.16
+### question 4
+Split the network 10.200.20.0/27 into 4 subnets and submit the broadcast address of the 2nd subnet as the answer.
+answer=To split **10.200.20.0/27** into 4 equal subnets, borrow **2 host bits** ($2^2 = 4$), which changes the prefix length from `/27` to **`/29`** (subnet mask `255.255.255.248`).
+
+Each `/29` subnet has a block size of **8 addresses** ($2^{32-29} = 8$):
+
+|**Subnet**|**Network Address**|**Usable Host Range**|**Broadcast Address**|
+|---|---|---|---|
+|**1st**|`10.200.20.0/29`|`10.200.20.1` – `10.200.20.6`|`10.200.20.7`|
+|**2nd**|`10.200.20.8/29`|`10.200.20.9` – `10.200.20.14`|**`10.200.20.15`**|
+|**3rd**|`10.200.20.16/29`|`10.200.20.17` – `10.200.20.22`|`10.200.20.23`|
+|**4th**|`10.200.20.24/29`|`10.200.20.25` – `10.200.20.30`|`10.200.20.31`|
+
+The broadcast address of the 2nd subnet is **`10.200.20.15`**.
+
