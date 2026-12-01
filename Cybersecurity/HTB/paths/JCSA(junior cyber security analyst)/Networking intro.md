@@ -426,7 +426,8 @@ The CIDR suffix is, therefore, the sum of all ones in the subnet mask.
 `Octet:             1st         2nd         3rd         4th Binary:         1111 1111 . 1111 1111 . 1111 1111 . 0000 0000 (/24) Decimal:           255    .    255    .    255    .     0`
 # Subnetting
 
-The division of an address range of IPv4 addresses into several smaller address ranges is called `subnetting`.
+The division of an addre
+ss range of IPv4 addresses into several smaller address ranges is called `subnetting`.
 
 A subnet is a logical segment of a network that uses IP addresses with the same network address. We can think of a subnet as a labeled entrance on a large building corridor. For example, this could be a glass door that separates various departments of a company building. With the help of subnetting, we can create a specific subnet by ourselves or find out the following outline of the respective network:
 
@@ -608,4 +609,9 @@ Each `/29` subnet has a block size of **8 addresses** ($2^{32-29} = 8$):
 |**4th**|`10.200.20.24/29`|`10.200.20.25` – `10.200.20.30`|`10.200.20.31`|
 
 The broadcast address of the 2nd subnet is **`10.200.20.15`**.
+
+
+# MAC Address 
+
+# IPv6 Address
 
